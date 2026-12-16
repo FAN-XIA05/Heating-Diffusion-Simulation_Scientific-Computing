@@ -23,7 +23,7 @@ Each C++ file has its own `main()` and should be compiled as a separate program.
 ### Reports and visualizations
 
 - `Part III Report.md` — report on the assigned Forward/Backward Euler comparison and the room-scale extension.
-- `Part III - Draft.md` — planning notes and draft material.
+- `Part III - Report.pdf`
 - `room_extension_3d_view_gif.py` — NumPy/Matplotlib renderer for the newer volumetric room animation. It also prints a comparison against reference values from `room_extension.cpp`.
 - `render_room_extension.py` — creates `room_extension_diagram.png` and `room_extension_animation.gif`.
 - `render_full_room.py` — creates an orthogonal-slice 3D animation and `full_room_slices_60s.png`.
