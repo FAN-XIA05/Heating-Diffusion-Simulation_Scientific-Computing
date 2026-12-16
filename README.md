@@ -27,10 +27,6 @@ Each C++ file has its own `main()` and should be compiled as a separate program.
 - `room_extension_3d_view_gif.py` — NumPy/Matplotlib renderer for the newer volumetric room animation. It also prints a comparison against reference values from `room_extension.cpp`.
 - `render_room_extension.py` — creates `room_extension_diagram.png` and `room_extension_animation.gif`.
 - `render_full_room.py` — creates an orthogonal-slice 3D animation and `full_room_slices_60s.png`.
-- `room_visuals.py` — creates the unit-cube snapshot and multi-slice figures, plus `room_extension_demo.gif`.
-- `numerical_visuals.py` — creates residual, cooling-curve, and CG-convergence figures.
-- `heatingDiffusionGraph.py` — creates a unit-cube heat/cooling animation.
-- `room_extension_visua.py` — an additional vectorized room visualization script; its output GIF is `room_extension_fast.gif`.
 
 The newer 3D animation compares the open-door and closed-door room scenarios over time:
 
