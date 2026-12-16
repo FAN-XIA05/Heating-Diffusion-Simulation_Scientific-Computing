@@ -7,7 +7,7 @@ This repository contains the C++ coursework and visualization files for a finite
 
 | File | Purpose |
 |---|---|
-| `Part1.cpp`, `pt1.1a.cpp` | Forward Euler for a scalar cooling equation and error norms against its exact solution. |
+| `pt1.1a.cpp` | Forward Euler for a scalar cooling equation and error norms against its exact solution. |
 | `pt1.1b.cpp` | One-dimensional heat equation with a CSR finite-difference Laplacian. |
 | `pt1.2a.cpp` | Assemble and display rows of a two-dimensional CSR Laplacian. |
 | `pt1.2b.cpp` | Two-dimensional Forward Euler heat evolution and sensor interpolation. |
